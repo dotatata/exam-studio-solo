@@ -1,0 +1,38 @@
+[
+  {
+    "pageIndex": 1,
+    "images": [
+      "/images/page_1_img_1.jpg",
+      "/images/page_1_img_2.jpg"
+    ]
+  },
+  {
+    "pageIndex": 2,
+    "images": [
+      "/images/page_2_img_3.jpg",
+      "/images/page_2_img_4.jpg",
+      "/images/page_2_img_5.jpg"
+    ]
+  },
+  {
+    "pageIndex": 3,
+    "images": [
+      "/images/page_3_img_6.jpg",
+      "/images/page_3_img_7.jpg",
+      "/images/page_3_img_8.jpg",
+      "/images/page_3_img_9.jpg"
+    ]
+  },
+  {
+    "pageIndex": 4,
+    "images": []
+  },
+  {
+    "pageIndex": 5,
+    "images": []
+  },
+  {
+    "pageIndex": 6,
+    "images": []
+  }
+]
